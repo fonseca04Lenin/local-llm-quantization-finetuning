@@ -1,5 +1,8 @@
 # Local LLM Quantization, Fine-Tuning & Evaluation
 
+Many organizations want to use AI on private records, but sending that data to a paid cloud service costs money every time and may not be allowed. This project tests whether a smaller AI model running on the organization's own computers can do the job instead. Our team of four shrank open AI models so they fit on ordinary hardware, gave them extra training on the task, and scored them against a paid cloud AI. After training, our best small model beat the paid one on three of the four tests (safety, using tools correctly, and answering factual questions) with no per-use cost. I led the training and testing.
+
+
 **AIML 4970 AI & Machine Learning Capstone, University of Nebraska at Omaha, Fall 2026**
 Sponsored by AI-CCORE (UNO). Team "The Harness": Cade Preister, Mohamed Ismail, Elvin Fonseca, Krisha Gurung.
 
